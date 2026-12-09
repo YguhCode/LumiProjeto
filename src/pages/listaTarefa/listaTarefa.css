@@ -1,0 +1,66 @@
+.item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 20px 0;
+}
+
+.conteudoAula {
+    flex: 1;
+    min-height: 0;
+    overflow-wrap: anywhere;
+}
+
+.item h2 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.item p {
+    margin: 8px 0 0;
+    white-space: pre-wrap;
+}
+
+.quandoAula {
+    color: #666;
+    font-size: 14px;
+}
+
+.listaVazia{
+    padding: 24px;
+    line-height: 1.5;
+}
+
+.checkConclusao {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    margin: 0;
+    accent-color: #593493;
+    cursor: pointer;
+}
+
+.itemConcluida h2 {
+    text-decoration: line-through;
+    color: #6b6673
+}
+
+.itemConcluida .quandoAula {
+    color: #6b6673;
+}
+
+.abrirDetalhes {
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    color: inherit;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.abrirDetalhes {
+    outline: 2px solid #593493;
+}

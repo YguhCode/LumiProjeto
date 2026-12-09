@@ -1,0 +1,29 @@
+.detalhesAula {
+    padding: 24px;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.detalhesAula h1 {
+    font-size: 26px;
+    line-height: 1.3;
+}
+
+.detalhesAula h2 {
+    font-size: 20px;
+    margin-top: 28px;
+}
+
+.detalhesAula p {
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.itemConcluido h2 {
+  text-decoration: line-through;
+  color: #6b6673;
+}
+
+.descricaoCompleta {
+    white-space: pre-wrap;
+}

@@ -1,0 +1,34 @@
+.resumoAula {
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 240px;
+}
+
+.resumoAula h1 {
+    font-size: 24px;
+    margin: 0 0 12px;
+}
+
+.resumoAula a {
+    line-height: 1.5;
+}
+
+.resumoAula dl {
+    margin-top: 28px;
+}
+
+.resumoAula dl div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.resumoAula dd {
+    margin: 0;
+    font-size: 28px;
+    font-weight: bold;
+    color: #593493;
+}
