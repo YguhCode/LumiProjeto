@@ -1,0 +1,18 @@
+.cabecalhoLumi {
+    --box-shadow: none;
+}
+
+.toolBarLumi {
+    --display: flex;
+    --background: #172f4d;
+    --color: white;
+    --min-height: 75px;
+}
+
+.logoLumi {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}

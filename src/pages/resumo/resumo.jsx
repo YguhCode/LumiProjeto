@@ -15,13 +15,24 @@ export default function Resumo({ tarefas }) {
         <Cabecalho nomePagina="Resumo" />
         <IonContent>
             <div className="resumoAula">
-                <h1>Suas aulas</h1>
-                <p>Os números acompanham os registros da lista</p>
-                <dl>
-                    <div><dl>Total de aulas</dl></div><div><dl>{total}</dl></div>
-                    <div><dl>Concluidas</dl></div><div><dl>{concluidas}</dl></div>
-                    <div><dl>Pendentes</dl></div><div><dl>{pendentes}</dl></div>
-                </dl>
+                <h1>Suas Livros</h1>
+                <p>Os números acompanham os registros da bibliot</p>
+                        <dl>
+                        <div>
+                            <dt>Total de livros</dt>
+                            <dd>{total}</dd>
+                        </div>
+
+                        <div>
+                            <dt>Concluídos</dt>
+                            <dd>{concluidas}</dd>
+                        </div>
+
+                        <div>
+                            <dt>Pendentes</dt>
+                            <dd>{pendentes}</dd>
+                        </div>
+                    </dl>
             </div>
         </IonContent>
     </>

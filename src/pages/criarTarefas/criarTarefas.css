@@ -1,48 +1,160 @@
-.tarefas{
+ion-content {
+    --background: #f4f6f9;
+}
+
+.tituloCadastro {
+    max-width: 450px;
+    margin: 24px auo 18px;
+    padding: 0 20px;
+    color: #244b83;
+    font-size: 23px;
+    font-weight: 700;
+    font-style: italic;
+    justify-content: center;
+    display: flex;
+}
+
+/* painel */
+
+.painel {
+    width: calc(100% - 39px);
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 16px;
+    background: #172f4d;
+    border-radius: 19px;
+    box-sizing: border-box;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 20px;
-    padding: 24px;
-    max-width: 448px;
-    margin: 0 auto;
+    gap: 8  px;
 }
 
-.tarefas h1 {
-    width: 100%;
-    margin: 0 0 12px;
-    font-size: 24px;
-    color: blue;
+/* titulo e capa */
+
+.topoLivro {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
 }
 
-.inputTarefa {
-    width: 100%;
+.campoTitulo {
+    flex: 1;
+    min-width: 0;
 }
 
-.inputTarefa label {
+.inputsTarefa label {
     display: block;
-    margin-bottom: 8px;
+    margin-bottom: 7px;
+    color: #172f4d;
+    font-size: 13px;
+    font-weight: 700;
 }
 
-.inputTarefa input,
-.inputTarefa textarea{
+.adicionarCapa input {
+    display: none;
+}
+
+.campoAutor {
+    margin-top: -20px;
+    max-width: 65%;
+}
+
+.campoAutor input {
+    height: 35px;
+}
+
+.inputsTarefa input, .inputsTarefa textarea {
     width: 100%;
-    padding: 10px;
-    font: inherit;
+    padding: 11px;
+    box-sizing: border-box;
+    border: 1px solid #d5dce5;
+    border-radius: 9px;
+    background: #fff;
     color: #202124;
-    background: white;
-    border: 1px solid #777;
-    border-radius: 8px;
+    font: inherit;
+    font-size: 13px;
 }
 
-.inputTarefa textarea {
-min-height: 160px;
-resize: vertical;
+.inputsTarefa input:focus,
+.inputsTarefa textarea:focus {
+    outline: none;
+    border-color: #d88c70;
+    box-shadow: 0 0 0 2px rgba(216, 140, 112, 0.2);
 }
 
-.inputTarefa input:focus,
-.inputTarefa textarea:focus {
-    outline: 2px solid #593493;
-    outline-offset: 2px;
+.adicionarCapa {
+    width: 90px;
+    min-width: 90px;
+    min-height: 90px;
+    border-radius: 13px;
+    background: #d88c70;
+    color: #172f4d;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.adicionarCapa ion-icon {
+    display: none;
+}
+
+/* descricao */
+
+.campoDescricao textarea {
+    min-height: 115px;
+    resize: vertical;
+}
+
+.dadosLivro {
+    width: calc(100% - 30px);
+    max-width: 450px;
+    margin: 16px auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    gap: 9px;
+}
+
+
+.cartaoLaranja{
+    background-color: #D88C70;
+    padding: 12px;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.cartaoLaranja label {
+    min-height: 32px;
+    font-size: 11px;
+    text-align: center;
+}
+
+.cartaoLaranja input {
+    padding: 8px 4px;
+    border: none;
+    border-radius: 7px;
+    font-size: 11px;
+    text-align: center;
+}
+
+.botaoSalvar {
+    width: calc(100% - 30px);
+    max-width: 450px;
+    margin: 15px auto 25px;
+}
+
+.botaoSalvar ion-button {
+    width: 100%;
+    margin: 0;
+    --background: #172f4d;
+    --background-hover: #244b83;
+    --border-radius: 13px;
+    --box-shadow: none;
+    font-weight: 700;
 }
 

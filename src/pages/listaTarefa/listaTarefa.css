@@ -1,66 +1,197 @@
-.item {
+
+.biblioteca {
+    padding: 20px 14px;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+/* Título */
+.cabecalhoBiblioteca {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.cabecalhoBiblioteca h1 {
+    color: #244b83;
+    font-size: 23px;
+    font-weight: 700;
+    font-style: italic;
+    margin: 0 0 5px;
+}
+
+.cabecalhoBiblioteca p {
+    color: #64748b;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Pesquisa */
+
+.pesquisaLivro {
+    margin: 0 auto 22px;
+    width: 90%;
+}
+
+.pesquisaLivro input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #244b83;
+    border-radius: 25px;
+    background: white;
+    color: #202124;
+    font-size: 13px;
+    outline: none;
+}
+
+.pesquisaLivro input:focus {
+    border: 2px solid #244b83;
+}
+
+/* Lista */
+
+.listaLivros {
+    background: transparent;
+    padding: 0;
+}
+
+.livroItem {
+    --background: transparent;
+    --padding-start: 0;
+    --inner-padding-end: 0;
+    --border-color: #e2e8f0;
+
+    margin-bottom: 10px;
+}
+
+.livro {
+    width: 100%;
     display: flex;
     align-items: center;
-    gap: 14px;
-    width: 100%;
-    padding: 20px 0;
+    gap: 12px;
+    padding: 10px 4px;
 }
 
-.conteudoAula {
+/* Capa */
+
+.capaLivro,
+.capaVazia {
+    width: 82px;
+    height: 108px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    object-fit: cover;
+    border: 1px solid #d5dce7;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+}
+
+.capaVazia {
+    background: #e8edf5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+    font-size: 11px;
+}
+
+/* Informações */
+
+.infoLivro {
     flex: 1;
-    min-height: 0;
-    overflow-wrap: anywhere;
+    min-width: 0;
 }
 
-.item h2 {
-    margin: 0 0 8px;
-    font-size: 20px;
+.infoLivro h2 {
+    margin: 0 0 5px;
+    font-size: 14px;
+    font-weight: 700;
 }
 
-.item p {
-    margin: 8px 0 0;
-    white-space: pre-wrap;
-}
-
-.quandoAula {
-    color: #666;
+.abrirDetalhes {
+    border: none;
+    background: transparent;
+    color: #172f4d;
+    font-weight: 700;
+    text-align: left;
+    padding: 0;
     font-size: 14px;
 }
 
-.listaVazia{
-    padding: 24px;
-    line-height: 1.5;
+.infoLivro p {
+    margin: 0 0 12px;
+    color: #64748b;
+    font-size: 12px;
 }
 
-.checkConclusao {
-    width: 24px;
-    height: 24px;
+/* Botões */
+
+.acoesLivro {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.acoesLivro button {
+    border: none;
+    background: transparent;
+    color: #244b83;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 0;
+}
+
+.acoesLivro .botaoExcluir {
+    color: #b94b4b;
+}
+
+/* Checkbox */
+.controleLeitura {
     flex-shrink: 0;
-    margin: 0;
-    accent-color: #593493;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     cursor: pointer;
+    padding: 5px;
 }
 
-.itemConcluida h2 {
-    text-decoration: line-through;
-    color: #6b6673
+.controleLeitura input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
 }
 
-.itemConcluida .quandoAula {
-    color: #6b6673;
+.checkVisual {
+    width: 23px;
+    height: 23px;
+    border: 2px solid #244b83;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
 }
 
-.abrirDetalhes {
-    background: none;
-    border: 0;
-    padding: 0;
-    font: inherit;
-    color: inherit;
-    text-align: left;
-    text-decoration: none;
-    cursor: pointer;
+.controleLeitura input:checked + .checkVisual {
+    background: #244b83;
 }
 
-.abrirDetalhes {
-    outline: 2px solid #593493;
+.controleLeitura input:checked + .checkVisual::after {
+    content: "✓";
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Foco na input leitura */
+.controleLeitura input:focus-visible + .checkVisual {
+    outline: 2px solid #789ac9;
+    outline-offset: 3px;
+}
+
+/* Lista vazia */
+.listaVazia {
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+    padding: 20px;
 }
