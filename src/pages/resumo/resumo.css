@@ -1,20 +1,33 @@
+
+ion-content {
+    --background: #f4f6f9;
+}
+
+/* Painel de estatísticas */
 .resumoAula {
-    max-width: 440px;
-    margin: 0 auto;
-    padding: 240px;
+    width: calc(100% - 39px);
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #172f4d;
+    color: white;
+    border-radius: 19px;
+    box-sizing: border-box;
 }
 
 .resumoAula h1 {
     font-size: 24px;
-    margin: 0 0 12px;
+    margin: 0 0 8px;
 }
 
-.resumoAula a {
+.resumoAula p {
     line-height: 1.5;
+    margin: 0;
+    color: #e2e8ed;
 }
 
 .resumoAula dl {
-    margin-top: 28px;
+    margin-top: 20px;
 }
 
 .resumoAula dl div {
@@ -22,13 +35,101 @@
     justify-content: space-between;
     align-items: center;
     gap: 16px;
-    padding: 20px 0;
-    border-bottom: 1px solid #ddd;
+    padding: 12px 0;
+    border-bottom: 1px solid #ffffff35;
+}
+
+.resumoAula dt {
+    font-size: 14px;
 }
 
 .resumoAula dd {
     margin: 0;
-    font-size: 28px;
+    font-size: 25px;
     font-weight: bold;
-    color: #593493;
+    color: #D88C70;
+}
+
+.livrosConcluidos {
+    width: calc(100% - 39px);
+    max-width: 450px;
+    margin: 25px auto;
+}
+
+.livrosConcluidos h2 {
+    font-size: 21px;
+    color: #172f4d;
+    margin-bottom: 16px;
+}
+
+.livroResumo {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+.livroResumo .capaLivro,
+.livroResumo .capaVazia {
+    width: 75px;
+    height: 105px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.livroResumo .capaVazia {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e2e8ed;
+    color: #172f4d;
+    font-size: 12px;
+    text-align: center;
+}
+
+.livroResumo .infoLivro {
+    flex: 1;
+    min-width: 0;
+}
+
+.livroResumo h3 {
+    margin: 0 0 5px;
+    font-size: 17px;
+    color: #172f4d;
+}
+
+.livroResumo .infoLivro > p {
+    margin: 0 0 12px;
+    color: #777;
+    font-size: 13px;
+}
+
+.descricaoLivro {
+    font-size: 13px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.descricaoLivro p {
+    margin: 4px 0 10px;
+    overflow-wrap: anywhere;
+}
+
+.statusConcluido {
+    display: inline-block;
+    margin-top: 5px;
+    color: #27845b;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.listaVazia {
+    text-align: center;
+    color: #777;
+    padding: 25px 10px;
 }

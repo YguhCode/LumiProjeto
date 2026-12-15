@@ -4,20 +4,26 @@ import "./resumo.css"
 
 
 export default function Resumo({ tarefas }) {
-    const total = tarefas.lenght;
-    const concluidas = tarefas.filter(
-        tarefas => tarefas.concluida
-    ).lenght;
-    const pendentes = total - concluidas
 
-   return (
-    <>
-        <Cabecalho nomePagina="Resumo" />
-        <IonContent>
-            <div className="resumoAula">
-                <h1>Suas Livros</h1>
-                <p>Os números acompanham os registros da bibliot</p>
-                        <dl>
+    const total = tarefas.length;
+
+    const concluidas = tarefas.filter(
+        tarefa => tarefa.concluida
+    );
+
+    const pendentes = total - concluidas.length;
+
+    return (
+        <>
+            <Cabecalho nomePagina="Resumo" />
+
+            <IonContent>
+
+                <div className="resumoAula">
+                    <h1>Seus Livros</h1>
+                    <p>Acompanhe suas leituras concluídas.</p>
+
+                    <dl>
                         <div>
                             <dt>Total de livros</dt>
                             <dd>{total}</dd>
@@ -25,7 +31,7 @@ export default function Resumo({ tarefas }) {
 
                         <div>
                             <dt>Concluídos</dt>
-                            <dd>{concluidas}</dd>
+                            <dd>{concluidas.length}</dd>
                         </div>
 
                         <div>
@@ -33,9 +39,55 @@ export default function Resumo({ tarefas }) {
                             <dd>{pendentes}</dd>
                         </div>
                     </dl>
-            </div>
-        </IonContent>
-    </>
-   ) 
-}
+                </div>
 
+                <div className="livrosConcluidos">
+                    <h2>Livros concluídos</h2>
+
+                    {concluidas.length === 0 ? (
+                        <p className="listaVazia">
+                            Você ainda não concluiu nenhum livro.
+                        </p>
+                    ) : (
+                        concluidas.map((tarefa, indice) => (
+                            <div className="livroResumo" key={indice}>
+
+                                {tarefa.imagem ? (
+                                    <img
+                                        src={tarefa.imagem}
+                                        alt={`Capa de ${tarefa.titulo}`}
+                                        className="capaLivro"
+                                    />
+                                ) : (
+                                    <div className="capaVazia">
+                                        Sem capa
+                                    </div>
+                                )}
+
+                                <div className="infoLivro">
+                                    <h3>{tarefa.titulo}</h3>
+
+                                    <p>{tarefa.autor || "Autor não informado"}</p>
+
+                                    <div className="descricaoLivro">
+                                        <strong>Descrição:</strong>
+                                        <p>
+                                            {tarefa.descricao ||
+                                                "Nenhuma descrição cadastrada."}
+                                        </p>
+                                    </div>
+
+                                    <span className="statusConcluido">
+                                        ✓ Livro concluído
+                                    </span>
+                                </div>
+
+                            </div>
+                        ))
+                    )}
+                </div>
+
+            </IonContent>
+        </>
+    );
+}
